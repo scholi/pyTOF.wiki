@@ -19,7 +19,7 @@ Please note that the file format is not document by ionToF and all the following
 The first 8 bytes are "ITStrF01" and are the header of the file.
 
 ## Block
-The rest is followed by blocks of Data all starting by five bytes, where the second to the fifth correspond to <19000000>(hex). The first byte is what I call the block type and usually take the value <00>,<01>,<03> or <80>(hex). The <00> type encode a key and a value, the 01 and 03 types stores a list of block names and their position in the binary file.
+The rest is followed by blocks of Data all starting by five bytes, where the second to the fifth correspond to <19000000>(hex). The first byte is what I call the block type and usually take the value <00>,<01>,<03> or <80>(hex). The <00> type encode a key and a value, the 01 and 03 types stores a list of block names and their position in the binary file and finally blocks <80> store binary data usually compressed with zlib.
 
 The first block is the root block of type 01 and store the position of all its sub-blocks.
 
