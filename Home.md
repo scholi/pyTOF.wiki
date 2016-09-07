@@ -6,14 +6,14 @@ Fortunately for us all the files use the same data structure.
 Please note that the file format is not document by ionToF and all the following informations were found by statistics and trial and error and may not be completely accurate.
 
 ## Notation
-In this wiki, a the < > brackets will be used to denote a hexadecimal representation of bytes.
-(content(12)) will denote a block of 12 bytes with undefined content and type.
-[slen(4)] will denote a block of 4 bytes where the value slen is a value stored as an int32.
-[pos(8)] will denote a block of 8 bytes where the value pos is a value stored as an int64.
-|x(4/8)| will denote a block of 4/8 bytes where the value x is a value stored as a float32/double64.
-{name(slen)} string of length slen encoded in byte
-{name(slen)}(UTF16) a string encoded on slen bytes using the UTF-16 encoding
-x(12) will represent a padding of 12 bytes (non-necessary 0). The meaning of those bytes are just unknown to my knowledge.
+* < > brackets will be used to denote a hexadecimal representation of bytes.
+* (content(12)) will denote a block of 12 bytes with undefined content and type.
+* [slen(4)] will denote a block of 4 bytes where the value slen is a value stored as an int32.
+* [pos(8)] will denote a block of 8 bytes where the value pos is a value stored as an int64.
+* |x(4/8)| will denote a block of 4/8 bytes where the value x is a value stored as a float32/double64.
+* {name(slen)} string of length slen encoded in byte
+* {name(slen)}(UTF16) a string encoded on slen bytes using the UTF-16 encoding
+* x(12) will represent a padding of 12 bytes (non-necessary 0). The meaning of those bytes are just unknown to my knowledge.
 
 ## Header
 The first 8 bytes are "ITStrF01" and are the header of the file.
