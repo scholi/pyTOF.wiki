@@ -3,6 +3,8 @@
 Here will be described a few informations about the fileformat used by ionTOF in their ITA,ITM and ITS files.
 Fortunately for us all the files use the same data structure.
 
+Please note that the file format is not document by ionToF and all the following informations were found by statistics and trial and error and may not be completely accurate.
+
 ## Notation
 In this wiki, a the < > brackets will be used to denote a hexadecimal representation of bytes.
 (content(12)) will denote a block of 12 bytes with undefined content and type.
