@@ -1,3 +1,6 @@
+# Documentation
+See details here: [[documentation]]
+
 # ionTOF file format ITM, ITA and ITS
 
 Here will be described a few informations about the fileformat used by ionTOF in their ITA,ITM and ITS files.
