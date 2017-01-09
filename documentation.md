@@ -22,3 +22,5 @@ The basics in an example:
 `# This example sum the channels for the mass 33 and 42u and skip the first 10 scans.`
 
 `B = A.getSumImageByMass([33,42],range(10,A.Nscan))`
+
+Please look at https://github.com/scholi/pyTOF/blob/master/doc/pyTOF%20Documentation.ipynb for more details
